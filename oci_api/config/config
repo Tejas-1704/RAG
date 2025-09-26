@@ -1,0 +1,17 @@
+[DEFAULT]
+user=ocid1.user.oc1..aaaaaaaauofmu4jqum3jcjtpzlm3s2pexu47xqprftopmbmv46rltnjapv7a
+fingerprint=9c:a7:ca:d9:66:17:fd:6a:fb:4b:72:39:cd:cf:63:e7
+tenancy=ocid1.tenancy.oc1..aaaaaaaaigt4utajpqlcw7ofsuz6m33bufl3nrem3kk6mhryzozdcyjfvtma
+region=uk-london-1
+key_file=C:\Users\Tejas\Downloads\oci_api\oci_api\config\oci_api_key.pem
+page_size=15
+host=0.0.0.0
+port=5000
+embed_model=cohere.embed-english-v3.0
+cohere_chat_model=ocid1.generativeaimodel.oc1.uk-london-1.amaaaaaask7dceyahpidcahiiyhcdmnvicfxo7suq3pxcimkyik75mbxziqq
+#3.1 llama 70b
+llama_chat_model=ocid1.generativeaimodel.oc1.uk-london-1.amaaaaaask7dceyarp4fbl4nicr66ibhaqqxg5w77nnzlgmof5hinslboika
+#3.3 llama 70b
+#llama_chat_model=ocid1.generativeaimodel.oc1.uk-london-1.amaaaaaask7dceyach2dyu6g5w5ocnvbkto2g76wxitj3rpddplsqoxqh2lq
+compartment_id=ocid1.compartment.oc1..aaaaaaaacqxr3j2qbhntidg2s32gb67lv7ydpbfkvcazqvnjfsaxj3vdxr7a
+endpoint=https://inference.generativeai.uk-london-1.oci.oraclecloud.com
